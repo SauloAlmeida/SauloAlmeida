@@ -8,21 +8,25 @@
   <img src="https://www.gitskins.com/api/section/race-about?username=sauloalmeida&mode=dark&v=2026-11-11" width="100%" alt="About Saulo Almeida: Backend Developer" />
 </picture>
 
-## AI First
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/ai-first-light.svg" />
+  <img src="assets/ai-first-dark.svg" width="100%" alt="Ai First: AI across the whole development cycle" />
+</picture>
 
-I build with AI across the whole development cycle, from the first idea to delivery, and I measure the result: about 30% faster feature delivery.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/claude-code-light.svg" />
+  <img src="assets/claude-code-dark.svg" width="100%" alt="Claude Code: My main coding tool" />
+</picture>
 
-## Claude Code
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/mcp-light.svg" />
+  <img src="assets/mcp-dark.svg" width="100%" alt="Mcp: Claude connected to real systems" />
+</picture>
 
-Claude Code is my main tool for writing, refactoring and testing backend code in C# and .NET.
-
-## MCP
-
-I use the Model Context Protocol to connect Claude to the systems I work with, so it acts on real context instead of guesses.
-
-## Skills
-
-I write Claude Skills that turn repeated tasks into reusable, versioned workflows.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg" />
+  <img src="assets/skills-dark.svg" width="100%" alt="Skills: Repeated tasks as reusable workflows" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/race-stack?username=sauloalmeida&mode=light&v=2026-11-11" />
